@@ -1,0 +1,17 @@
+{
+  "title": "",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "theme": {
+    "ink": "#142639",
+    "accent": "#D63729",
+    "good": "#127462"
+  },
+  "highlight": [],
+  "subtitles": null,
+  "shots": [],
+  "audio": []
+}
